@@ -1,0 +1,4 @@
+<resources>
+    <!-- Only the window theme. The Material 3 theme is applied in Compose. -->
+    <style name="Theme.TicTacToe" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

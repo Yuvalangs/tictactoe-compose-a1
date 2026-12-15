@@ -2,6 +2,9 @@ local.properties
 *.jks
 google-services.json
 /build
+build/
+.gradle/
+.kotlin/
 .idea
 course/
 .claude/settings.local.json
