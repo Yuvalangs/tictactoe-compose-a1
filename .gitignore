@@ -1,0 +1,7 @@
+local.properties
+*.jks
+google-services.json
+/build
+.idea
+course/
+.claude/settings.local.json
